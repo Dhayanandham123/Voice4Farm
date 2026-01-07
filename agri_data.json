@@ -1,0 +1,65 @@
+{
+  "prices": {
+    "tomato": {
+      "Bengaluru Mandi": {
+        "price": 2200,
+        "transport_cost_per_unit": 150,
+        "commission_rate": 0.05
+      },
+      "Mysuru Mandi": {
+        "price": 2100,
+        "transport_cost_per_unit": 120,
+        "commission_rate": 0.06
+      }
+    },
+    "onion": {
+      "Bengaluru Mandi": {
+        "price": 1800,
+        "transport_cost_per_unit": 140,
+        "commission_rate": 0.05
+      },
+      "Hubli Mandi": {
+        "price": 1850,
+        "transport_cost_per_unit": 200,
+        "commission_rate": 0.04
+      }
+    },
+    "potato": {
+      "Bengaluru Mandi": {
+        "price": 1500,
+        "transport_cost_per_unit": 160,
+        "commission_rate": 0.05
+      },
+      "Hassan Mandi": {
+        "price": 1600,
+        "transport_cost_per_unit": 100,
+        "commission_rate": 0.07
+      }
+    },
+    "wheat": {
+      "Bengaluru Mandi": {
+        "price": 2500,
+        "transport_cost_per_unit": 180,
+        "commission_rate": 0.05
+      }
+    }
+  },
+  "buyers": {
+    "Bengaluru Mandi_tomato": {
+      "name": "Fresh Veggies Inc.",
+      "phone": "+919876543210"
+    },
+    "Mysuru Mandi_tomato": {
+      "name": "Mysore Traders",
+      "phone": "+919876543211"
+    },
+    "Hubli Mandi_onion": {
+        "name": "Karnataka Agro",
+        "phone": "+919876543212"
+    },
+    "Hassan Mandi_potato": {
+        "name": "Malnad Produce",
+        "phone": "+919876543213"
+    }
+  }
+}

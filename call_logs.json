@@ -1,0 +1,32 @@
+[
+  {
+    "farmer_number": "+13194814474",
+    "crop": "onion",
+    "quantity": 4.0,
+    "best_mandi": "Hubli Mandi",
+    "net_profit": 6304.0,
+    "price_per_quintal": 1850.0,
+    "choice": "sms",
+    "timestamp": "2025-10-04T19:58:32.629470"
+  },
+  {
+    "farmer_number": "+916380842526",
+    "crop": "onion",
+    "quantity": "10.0",
+    "best_mandi": "Hubli Mandi",
+    "net_profit": "15760.0",
+    "price_per_quintal": "1850",
+    "choice": "sms",
+    "timestamp": "2025-10-04T20:01:11.823604"
+  },
+  {
+    "farmer_number": "+916380842526",
+    "crop": "onion",
+    "quantity": "4.0",
+    "best_mandi": "Hubli Mandi",
+    "net_profit": "6304.0",
+    "price_per_quintal": "1850",
+    "choice": "sms",
+    "timestamp": "2025-10-04T20:44:31.886760"
+  }
+]
